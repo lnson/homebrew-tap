@@ -1,6 +1,6 @@
 cask "okeytre" do
-  version "0.4.9"
-  sha256 "bc8729b9b111e214cfa8b5c3b9fbb8e34bede66682165ada268ed791fddd3d79"
+  version "0.4.10"
+  sha256 "22ba949b01dcaa52be95030ee2fc1dfa7565843222cbf3be00b88ac02ba5b64c"
 
   url "https://github.com/lnson/OKeyTreIME/releases/download/macos-v#{version}/OKeyTre-v#{version}.pkg",
       verified: "github.com/lnson/OKeyTreIME/"
